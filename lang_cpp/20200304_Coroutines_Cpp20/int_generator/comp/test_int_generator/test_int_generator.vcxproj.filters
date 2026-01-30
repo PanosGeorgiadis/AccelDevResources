@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="src">
+      <UniqueIdentifier>{876f1a84-5f16-4537-b381-b72b5382c73d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="intf">
+      <UniqueIdentifier>{cde5605c-fd2a-4dd4-966c-2394a7a59b0d}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="test_int_generator.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\..\intf\int_generator\int_generator.h">
+      <Filter>intf</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\intf\test\test.h">
+      <Filter>intf</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

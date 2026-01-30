@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="intf">
+      <UniqueIdentifier>{120d5a91-8e50-4fff-98b1-b5e1404575a5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="intf\resumable">
+      <UniqueIdentifier>{27f2590e-8d75-4aad-90c3-7e1b1fc8494b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="intf\test">
+      <UniqueIdentifier>{a9aa7a2a-3826-4630-b1cf-7650d03b1a06}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="test_resumable.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\..\intf\resumable\resumable.h">
+      <Filter>intf\resumable</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\intf\test\test.h">
+      <Filter>intf\test</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

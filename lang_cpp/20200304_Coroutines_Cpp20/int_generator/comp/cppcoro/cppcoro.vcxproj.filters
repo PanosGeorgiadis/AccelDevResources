@@ -1,0 +1,284 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="intf">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="src">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\..\intf\cppcoro\cancellation_source.hpp">
+      <Filter>intf</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\intf\cppcoro\cancellation_token.hpp">
+      <Filter>intf</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\intf\cppcoro\config.hpp">
+      <Filter>intf</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\intf\cppcoro\file.hpp">
+      <Filter>intf</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\intf\cppcoro\file_buffering_mode.hpp">
+      <Filter>intf</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\intf\cppcoro\file_open_mode.hpp">
+      <Filter>intf</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\intf\cppcoro\file_read_operation.hpp">
+      <Filter>intf</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\intf\cppcoro\file_share_mode.hpp">
+      <Filter>intf</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\intf\cppcoro\file_write_operation.hpp">
+      <Filter>intf</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\intf\cppcoro\fmap.hpp">
+      <Filter>intf</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\intf\cppcoro\generator.hpp">
+      <Filter>intf</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\intf\cppcoro\inline_scheduler.hpp">
+      <Filter>intf</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\intf\cppcoro\io_service.hpp">
+      <Filter>intf</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\intf\cppcoro\is_awaitable.hpp">
+      <Filter>intf</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\intf\cppcoro\multi_producer_sequencer.hpp">
+      <Filter>intf</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\intf\cppcoro\on_scope_exit.hpp">
+      <Filter>intf</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\intf\cppcoro\operation_cancelled.hpp">
+      <Filter>intf</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\intf\cppcoro\read_only_file.hpp">
+      <Filter>intf</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\intf\cppcoro\read_write_file.hpp">
+      <Filter>intf</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\intf\cppcoro\readable_file.hpp">
+      <Filter>intf</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\intf\cppcoro\recursive_generator.hpp">
+      <Filter>intf</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\intf\cppcoro\resume_on.hpp">
+      <Filter>intf</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\intf\cppcoro\round_robin_scheduler.hpp">
+      <Filter>intf</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\intf\cppcoro\schedule_on.hpp">
+      <Filter>intf</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\intf\cppcoro\sequence_barrier.hpp">
+      <Filter>intf</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\intf\cppcoro\sequence_range.hpp">
+      <Filter>intf</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\intf\cppcoro\sequence_traits.hpp">
+      <Filter>intf</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\intf\cppcoro\shared_task.hpp">
+      <Filter>intf</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\intf\cppcoro\single_consumer_async_auto_reset_event.hpp">
+      <Filter>intf</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\intf\cppcoro\single_consumer_event.hpp">
+      <Filter>intf</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\intf\cppcoro\single_producer_sequencer.hpp">
+      <Filter>intf</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\intf\cppcoro\static_thread_pool.hpp">
+      <Filter>intf</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\intf\cppcoro\sync_wait.hpp">
+      <Filter>intf</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\intf\cppcoro\task.hpp">
+      <Filter>intf</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\intf\cppcoro\when_all.hpp">
+      <Filter>intf</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\intf\cppcoro\when_all_ready.hpp">
+      <Filter>intf</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\intf\cppcoro\writable_file.hpp">
+      <Filter>intf</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\intf\cppcoro\write_only_file.hpp">
+      <Filter>intf</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\intf\cppcoro\async_auto_reset_event.hpp">
+      <Filter>intf</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\intf\cppcoro\async_generator.hpp">
+      <Filter>intf</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\intf\cppcoro\async_latch.hpp">
+      <Filter>intf</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\intf\cppcoro\async_manual_reset_event.hpp">
+      <Filter>intf</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\intf\cppcoro\async_mutex.hpp">
+      <Filter>intf</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\intf\cppcoro\async_scope.hpp">
+      <Filter>intf</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\intf\cppcoro\awaitable_traits.hpp">
+      <Filter>intf</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\intf\cppcoro\broken_promise.hpp">
+      <Filter>intf</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\intf\cppcoro\cancellation_registration.hpp">
+      <Filter>intf</Filter>
+    </ClInclude>
+    <ClInclude Include="cancellation_state.hpp">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="socket_helpers.hpp">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="spin_mutex.hpp">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="spin_wait.hpp">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="auto_reset_event.hpp">
+      <Filter>src</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="cancellation_registration.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="cancellation_source.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="cancellation_state.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="cancellation_token.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="file.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="file_read_operation.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="file_write_operation.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="io_service.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="ip_address.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="ip_endpoint.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="ipv4_address.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="ipv4_endpoint.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="ipv6_address.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="ipv6_endpoint.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="lightweight_manual_reset_event.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="read_only_file.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="read_write_file.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="readable_file.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="socket.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="socket_accept_operation.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="socket_connect_operation.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="socket_disconnect_operation.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="socket_helpers.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="socket_recv_from_operation.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="socket_recv_operation.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="socket_send_operation.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="socket_send_to_operation.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="spin_mutex.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="spin_wait.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="static_thread_pool.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="win32.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="writable_file.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="write_only_file.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="async_auto_reset_event.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="async_manual_reset_event.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="async_mutex.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="auto_reset_event.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>
